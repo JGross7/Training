@@ -76,6 +76,7 @@ Build varied queries from service names, role titles, client problems and outcom
 - "outsourced CFO" RFP nonprofit
 - "subcontract" OR "join our network" fractional CFO firm
 - "13-week cash flow" consultant, "board deck" finance help, "AI finance automation" consultant
+Source notes from earlier runs: Fractionus shows the same "$150 - $300, 10 - 20 hrs/week" band on every listing, so treat Fractionus pay and hours as unknown unless the original post states them. startup.jobs blocks automated reading. Many Fractionus firm listings are closed; check status.
 Prefer original posts and listings. Use accessible public information; disclose blocked, private, paywalled or unindexed sources and use public alternatives. Never claim exhaustive coverage.
 
 ## 6. Freshness and duplicates
