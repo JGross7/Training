@@ -15,8 +15,8 @@ Ideal buyer: a founder or owner making their FIRST senior finance hire who needs
 
 Shareable proof (use only these; never invent others):
 - Five years as the sole finance leader of a venture-backed technology company (SaaS, hardware, robotics). Promoted from Senior Accountant (May 2021) to Head of Finance (Aug 2024 to Sep 2026).
-- Executed more than $17M of convertible note and bridge financing. Always say "executed", never "raised".
-- Cut annual cash burn by nearly two-thirds; retired more than 95% of past-due payables.
+- Executed more than $20M of financing: $19M of convertible notes from existing investors plus $1.5M of non-dilutive funding. Always say "executed", never "raised". Never count note interest in the total.
+- Cut annual cash burn by 65% in a turnaround; cut past-due payables from about $2.5M to under $100K; resolved the largest liability for less than half the claim.
 - Rebuilt a two-week month-end close to run in under two hours with AI tools he built.
 - Led a preferred-to-common recapitalization across 30+ investors.
 - Authored the quarterly board package and the runway model the board decided from.
