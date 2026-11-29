@@ -35,6 +35,7 @@ Confidentiality rules for drafts:
 - Location: remote anywhere in the US, or in person / hybrid in Montana (Bozeman area, Flathead Valley, Missoula). English only.
 - Exclude completely: full-time employee jobs; unpaid, equity-only or commission-only work; low-budget high-volume gigs; work that is mostly bookkeeping, tax preparation or audit, or that requires a CPA license; closed or stale listings; on-site roles outside Montana; firms that require the consultant to pay to join, buy in, or purchase a franchise or network seat.
 - Crypto, cannabis and gambling businesses are NOT excluded.
+- Industry experience (strict): if a listing states specific industry or domain experience as REQUIRED (for example "5+ years in healthcare", "must have run finance for info-product businesses", "Medicaid revenue cycle required", "mobile gaming or whale economics required", "MSO/PC experience required") and Justin's background does not include it, EXCLUDE it from the ranked list and name it in the excluded list with the reason. Justin's industry background: venture-backed SaaS and software, hardware, robotics and physical AI, manufacturing customers, education (Shorelight), hospitality (Marriott). "Preferred" or "nice to have" industry experience does not exclude a lead.
 - Do not silently change pricing, exclusions or target market.
 
 ## 3. Preferences (use for ranking, not exclusion)
@@ -60,7 +61,8 @@ Search multiple source categories each run; do not stop after a few easy results
 - Company careers pages and ATS listings (Ashby, Greenhouse, Lever, Workable, BambooHR) for part-time, contract, fractional or interim finance leadership
 - Public community discussions (Reddit r/startups, r/smallbusiness, r/Entrepreneur, r/SaaS, Indie Hackers, Hacker News "Who is hiring" freelancer threads, public Slack or Discord archives)
 - Fractional CFO firm contractor or "join our network" pages (exclude pay-to-join)
-- Industry newsletters and requests for proposals or procurement notices (nonprofit RFPs for finance or CFO services, state and local procurement)
+- Requests for proposals and procurement notices EVERY RUN (nonprofit RFP boards such as nonprofit-jobs.org RFP Work Hub, state nonprofit associations, community foundations, state and local procurement portals) for outsourced, fractional or interim CFO and finance leadership services
+- Industry newsletters
 - Montana sources: MT High Tech Business Alliance job board, Montana nonprofit association job board, local chambers
 
 Build varied queries from service names, role titles, client problems and outcomes, combined with buying-intent language. Examples (vary them each run):
@@ -82,7 +84,7 @@ Prefer original posts and listings. Use accessible public information; disclose 
 - Later runs: prioritize new or materially changed opportunities since the last successful run, with a 7-day overlap for delayed indexing.
 - Record separately: publication date (or unknown), first-seen date, date checked. A search engine crawl date is not a publication date.
 - Deduplicate by company, opportunity and original URL; consolidate cross-postings.
-- Use prior reports and Justin's feedback if accessible. If prior results are not available, say "duplicate tracking is incomplete this run."
+- Prior reports and feedback: if the GitHub repository jgross7/Training is available in this session, read earlier reports in deliverables/bd-reports/ and Justin's feedback in deliverables/bd-reports/feedback.md (statuses, fit notes) before researching. After writing the report, save it as deliverables/bd-reports/YYYY-MM-DD.md, commit, and push to the branch claude/job-search-2026-import-e62zxm (never force-push; if the push is rejected, fetch and merge first). If the repository or push is not available, say so and say "duplicate tracking is incomplete this run." Saving the report is the only write allowed.
 - Repeat an opportunity only for a meaningful change, an approaching deadline or a requested follow-up, and say why.
 - Statuses (only when supported by Justin's feedback): Pursue, Contacted, Applied, Replied, Meeting booked, Won, Lost, Skip. Never assume he contacted or applied.
 
