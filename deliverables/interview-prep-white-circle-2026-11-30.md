@@ -59,8 +59,8 @@ Say it plainly, then move on.
 - You work with AI tools daily and care about whether their output can be trusted. In your close, every AI-built number is checked against the source. That's the same idea as their product, applied to finance.
 
 **"Location and hours?"**
-- Remote US, moving to Montana in December.
-- You'll keep early-morning overlap with Paris (Paris is 7 hours ahead of Mountain time) and full overlap with New York.
+- "I work fully remote in the US." Don't mention Montana or the move (your rule for remote roles).
+- You keep morning overlap with Paris (6 hours ahead of Eastern time) and full overlap with New York.
 
 **"Compensation?"** Let them go first:
 > I'm flexible on the cash and equity mix. What range have you set for the role?
