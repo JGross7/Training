@@ -4,7 +4,31 @@
 **How it came about:** warm intro from Amy Villeneuve. Amy told Sinéad about your work at Humatics. Sinéad is "starting to think about implementing AI agents at Resurety" and wrote that Amy said you've "done some great things on the AI front for finance."
 **What this call is:** a discovery conversation, not an interview. Your goal is to understand where the manual work is, show you've done this for real, and leave with a clear next step (a second call or a small scoped project).
 
+## NEW (12/4): about 75 people and no finance team
+This turns the call from "AI agents advice" into a likely **fractional or interim finance lead** opening. Sinéad, as COO, is probably carrying finance herself, with outside accountants doing the books. Keep the call on her agenda (AI agents), but steer it to the bigger gap with questions:
+- "Who owns finance today: you, an outside accounting firm, a bookkeeper? How long does the close take?"
+- "Who builds the budget, the forecast and the board numbers?"
+- "Is there an audit? Who prepares for it?"
+- "CleanTrade runs through a regulated subsidiary. Who handles the financial reporting that goes with that?" Ask this, don't assume. You don't know their filing obligations.
+- "Are you planning a raise or debt in the next year?"
+
+**How to position yourself:** "At 75 people most companies have a finance lead. The opportunity is to build that function AI-first from day one, so you get a fast close, a live forecast and clean board reporting without hiring a team of five. That's exactly what I did at Humatics."
+
+**If she asks how you'd work:**
+1. A **2 to 3 week paid diagnostic.** Map how finance runs today, set up the close and forecast, and pick the first AI workflows.
+2. Then a **fractional Head of Finance retainer**, 1 to 2 days a week, building the finance function and the AI workflows together.
+3. Or **interim/full-time** if they want someone in the seat.
+
+**Pricing, only if pressed:**
+- diagnostic: $5K to $7.5K
+- retainer: about $8K to $9K a month for 1 day a week, $14K to $16K for 2 days a week
+
+Better: "I'll send a one-page proposal after I understand the setup."
+
+**Your honest headline:** five years as the only finance person at a venture-backed technology company. Your story is building the function from the ledger up, the board and runway model, $20M+ executed, and an AI close that runs in under two hours.
+
 ## The company in 60 seconds
+- **Size:** about 75 people (per Justin, 12/4). No in-house finance team.
 - Boston (40 Water Street). Founded 2012 by CEO **Lee Taylor**. Customers include Meta, Invenergy and HASI.
 - Data, software and markets for clean energy buyers, sellers and investors:
   - **CleanSight:** analytics and reports on power prices, weather-driven risk and emissions.
